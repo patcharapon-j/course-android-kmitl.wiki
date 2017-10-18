@@ -2,8 +2,6 @@
 
 ในการสร้างแอพพลิเคชั่น เราต้องมีกาาติดต่อกับตัว Server เพื่อแลกเปลี่ยนข้อมูลบ่อยครั้งมาก โดยเราจะใช้ Retrofit และ OKHttp ในการช่วย
 
-![Screen Shot 2560-10-18 at 13.48.03](/Users/patcharaponjoksamut/Desktop/Screen Shot 2560-10-18 at 13.48.03.png)
-
 ## Client-Server
 
 ในโครงสร้างแบบ Client-Server ตัว Mobile App (Client) จะทำการส่ง Request ไปหา Server ในรูปแบบของ HTML และ ตัว Server จะส่งข้อมูลกลับมา ซึ่งในกรณีนี้เราจะให้อยู่ในรูปแบบของ Json
