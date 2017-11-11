@@ -11,7 +11,7 @@
 
 ## Unit Test
 ### EmailValidationFailTest.java
-เป็น class ที่ใช้ทดสอบการ Validate Email โดยใน Class นี้จะมี Test Case ของรูปแบบ Email ที่**ผิด**ทั้งหมด
+เป็น class ที่ใช้ทดสอบการ Validate Email โดยใน Class นี้จะมี Test Case ของรูปแบบ Email ที่ **ผิด** ทั้งหมด
 * EmailIsNull - Email เป็นค่า Null
 * EmailIsEmpty - Email เป็นค่า String เปล่า
 * EmailIsRandomString - Email เป็น String ตัวอักษรสุ่ม
@@ -23,8 +23,23 @@
 * EmailInvalidDot - Email ใส่จุดผิดที่
 
 ### EmailValidationPassTest.java
-เป็น class ที่ใช้ทดสอบการ Validate Email โดยใน Class นี้จะมี Test Case ของรูปแบบ Email ที่**ถุกต้อง**ทั้งหมด
+เป็น class ที่ใช้ทดสอบการ Validate Email โดยใน Class นี้จะมี Test Case ของรูปแบบ Email ที่ **ถุกต้อง** ทั้งหมด
 * EmailStandart - Email ที่ไม่มี . ใน Host Name
 * EmailWithDot - Email ที่มี . ใน Host Name
 * EmailWithDotEnd - Email ที่มี . ใน Domain Name
 * EmailWithStrangeEnd - Email ที่มีลงท้าย Domain ไม่ทั่วไป
+
+### NameValidationFailTest.java
+เป็น class ที่ใช้ทดสอบการ Validate Email โดยใน Class นี้จะมี Test Case ของรูปแบบ Name ที่ **ผิด** ทั้งหมด
+* NameIsNull - ชื่อเป็นค่า Null
+* NameIsEmptyString - ชื่อเป็น String เปล่า
+* NameContainNumber - ชื่อทีตัวเลข
+* NameContainSpecialCharacter - ชื่อมีอักขระพิเศษ
+* NameIsNonEnglish - ชื่อไม่ใช่ภาษาอังกฤษ
+
+### NameValidationPassTest.java
+เป็น class ที่ใช้ทดสอบการ Validate Email โดยใน Class นี้จะมี Test Case ของรูปแบบ Name ที่ **ถูก** ทั้งหมด
+* NameIsSingleCharacter - ชื่อตัวอักษรเดียว
+* NameIsSingleWord - ชื่ออย่างเดียว
+* NameIsFullName - ชื่อและนามสกุล
+* NameisFullNameWithMiddleName - ชื่อ นามสกุล และชื่อกลาง
